@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090711">
+<title>GASAK STORE — Digital Store</title>
+<style>
+:root{--bg:#090711;--panel:#141020;--panel2:#1b142b;--purple:#a855f7;--pink:#ec4899;--text:#f7f2ff;--muted:#aaa0b8;--line:#30243e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#38205c 0,transparent 48%),var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0b0812df;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{font-weight:900;letter-spacing:1px;font-size:21px}.brand span{color:var(--purple)}
+nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a:hover{color:white}
+.btn{border:0;border-radius:12px;padding:11px 16px;color:white;font-weight:750;background:linear-gradient(100deg,var(--purple),var(--pink));cursor:pointer;box-shadow:0 7px 25px #a855f733}
+.hero{padding:76px 0 48px;text-align:center}.pill{display:inline-flex;border:1px solid #a855f755;background:#a855f719;color:#d9b9ff;border-radius:99px;padding:7px 13px;font-size:12px;font-weight:750}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-2px;margin:20px auto 14px;max-width:850px}
+.grad{background:linear-gradient(90deg,#c084fc,#f0abfc,#fb7185);color:transparent;background-clip:text}
+.sub{color:var(--muted);max-width:590px;margin:0 auto 25px}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn.alt{background:#ffffff0a;border:1px solid var(--line);box-shadow:none}
+.stats{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin:40px auto 0;color:var(--muted);font-size:13px}.stats b{display:block;color:white;font-size:20px}
+.section{padding:32px 0 62px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}.section h2{font-size:27px;margin:0}.section p{color:var(--muted);margin:5px 0 0}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.search{flex:1;min-width:190px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:white;outline:none}.filter{background:var(--panel);color:white;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(150deg,#1b1428,#100d18);border:1px solid var(--line);border-radius:18px;padding:18px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#9253c7}
+.icon{height:46px;width:46px;border-radius:13px;display:grid;place-items:center;background:#a855f726;font-size:22px;margin-bottom:15px}
+.tag{font-size:11px;color:#d8b4fe;background:#a855f71c;border-radius:99px;padding:5px 9px;display:inline-block}
+.card h3{margin:12px 0 4px;font-size:18px}.desc{color:var(--muted);font-size:13px;min-height:40px}.price{font-weight:900;font-size:20px;margin:15px 0}.price small{font-size:12px;color:var(--muted);font-weight:500}
+.card .btn{width:100%}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info article{padding:18px;border:1px solid var(--line);border-radius:16px;background:#ffffff06}.info b{display:block;margin:8px 0}.info p{font-size:13px;margin:0}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:10;place-items:center;padding:18px}.modal.show{display:grid}.dialog{width:min(440px,100%);background:#171123;border:1px solid var(--line);border-radius:18px;padding:22px}.dialog h3{margin-top:0}.dialog p{color:var(--muted);font-size:14px}.dialog .btn{width:100%;margin-top:10px}.close{float:right;background:none;color:white;border:0;font-size:22px;cursor:pointer}
+@media(max-width:760px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:1fr}.hero{padding-top:58px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.stats{gap:22px}h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">GASAK<span>.</span>STORE</a>
+  <nav><a href="#home">Beranda</a><a href="#produk">Produk</a><a href="#cara">Cara Order</a></nav>
+  <a class="btn" href="#produk">Belanja</a>
+</div></header>
+<main>
+<section class="hero wrap" id="home">
+  <span class="pill">✦ DIGITAL STORE • SIMPLE • FAST</span>
+  <h1>Upgrade kebutuhan digitalmu di <span class="grad">GASAK STORE</span></h1>
+  <p class="sub">Temukan produk dan layanan digital pilihan dengan proses pemesanan yang mudah, cepat, dan jelas.</p>
+  <div class="hero-actions"><a class="btn" href="#produk">Lihat Katalog</a><a class="btn alt" href="#cara">Cara Order</a></div>
+  <div class="stats"><div><b>24/7</b>Dapat order kapan saja</div><div><b>Fast</b>Proses praktis</div><div><b>Secure</b>Transaksi lebih jelas</div></div>
+</section>
+<section class="section wrap" id="produk">
+ <div class="section-head"><div><h2>Katalog Produk</h2><p>Pilih produk digital yang kamu butuhkan.</p></div><span class="tag">KATALOG DEMO</span></div>
+ <div class="tools"><input class="search" id="search" placeholder="Cari produk..." aria-label="Cari produk"><select class="filter" id="filter"><option value="all">Semua kategori</option><option value="desain">Desain</option><option value="template">Template</option><option value="layanan">Layanan</option></select></div>
+ <div class="grid" id="products">
+  <article class="card" data-category="desain" data-name="Paket desain logo"><div class="icon">✦</div><span class="tag">DESAIN</span><h3>Paket Desain Logo</h3><div class="desc">Desain identitas visual untuk kebutuhan komunitas atau usaha.</div><div class="price">Rp25.000 <small>/ paket</small></div><button class="btn order" data-product="Paket Desain Logo" data-price="Rp25.000">Pesan Sekarang</button></article>
+  <article class="card" data-category="template" data-name="Template sosial media"><div class="icon">▧</div><span class="tag">TEMPLATE</span><h3>Template Sosial Media</h3><div class="desc">Template konten yang bisa kamu edit sesuai kebutuhan.</div><div class="price">Rp15.000 <small>/ paket</small></div><button class="btn order" data-product="Template Sosial Media" data-price="Rp15.000">Pesan Sekarang</button></article>
+  <article class="card" data-category="layanan" data-name="Jasa edit video"><div class="icon">▶</div><span class="tag">LAYANAN</span><h3>Jasa Edit Video</h3><div class="desc">Edit video pendek untuk konten dan promosi.</div><div class="price">Rp30.000 <small>/ video</small></div><button class="btn order" data-product="Jasa Edit Video" data-price="Rp30.000">Pesan Sekarang</button></article>
+ </div>
+</section>
+<section class="section wrap" id="cara">
+ <div class="section-head"><div><h2>Belanja lebih mudah</h2><p>Alur pemesanan yang sederhana.</p></div></div>
+ <div class="info">
+  <article><div class="icon">01</div><b>Pilih produk</b><p>Pilih produk dari katalog dan tekan tombol pesan.</p></article>
+  <article><div class="icon">02</div><b>Konfirmasi order</b><p>Hubungi admin untuk memastikan detail dan ketersediaan produk.</p></article>
+  <article><div class="icon">03</div><b>Selesaikan pembayaran</b><p>Gunakan metode pembayaran resmi yang dikonfirmasi admin.</p></article>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 GASAK STORE. All rights reserved.</span><span>Digital products • Indonesia</span></div></footer>
+<div class="modal" id="modal"><div class="dialog"><button class="close" id="close" aria-label="Tutup">×</button><h3>Konfirmasi Pesanan</h3><p id="orderText"></p><p>Ini masih tampilan demo. Hubungkan WhatsApp admin dan penyedia pembayaran resmi sebelum menerima transaksi sungguhan.</p><button class="btn" id="contact">Hubungi Admin</button></div></div>
+<script>
+const search=document.getElementById('search'), filter=document.getElementById('filter');
+function applyFilter(){const q=search.value.toLowerCase(),cat=filter.value;document.querySelectorAll('.card').forEach(c=>{c.hidden=!(c.dataset.name.includes(q)&&(cat==='all'||c.dataset.category===cat));});}
+search.addEventListener('input',applyFilter);filter.addEventListener('change',applyFilter);
+let selected='';
+document.querySelectorAll('.order').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.product+' — '+b.dataset.price;document.getElementById('orderText').textContent=selected;document.getElementById('modal').classList.add('show');}));
+document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('show');
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('show')});
+document.getElementById('contact').onclick=()=>{
+  const phone='6283845384381';
+  const message='Halo admin GASAK STORE, saya ingin memesan: '+selected+'. Mohon info langkah selanjutnya.';
+  window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(message),'_blank');
+};
+</script>
+</body></html>
